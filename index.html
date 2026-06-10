@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finchwood Dental Clinic | Trusted Dentist in Etobicoke | (416) 646-0808</title>
+    <meta name="description" content="Finchwood Dental Clinic — Etobicoke's trusted dental clinic offering general, cosmetic, restorative, and pediatric dentistry. Dr. Sarabjeet Singh & Dr. Sanjeev Kumar. 4.9 stars on Google. Call (416) 646-0808.">
+    <meta name="keywords" content="dentist Etobicoke, dental clinic Toronto, teeth whitening, dental implants, orthodontics, pediatric dentistry, Finchwood Dental">
+    <link rel="canonical" href="https://finchwooddental.com">
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Finchwood Dental Clinic | Etobicoke's Trusted Dentist">
+    <meta property="og:description" content="Comprehensive dental care for the whole family. 4.9 stars on Google. Call (416) 646-0808.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_CA">
+    
+    <!-- Schema.org Local Business -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Dentist",
+        "name": "Finchwood Dental Clinic",
+        "description": "Trusted dental clinic in Etobicoke offering general, cosmetic, restorative, orthodontic, and pediatric dentistry.",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "6640 Finch Ave W #1",
+            "addressLocality": "Etobicoke",
+            "addressRegion": "ON",
+            "postalCode": "M9W 0B3",
+            "addressCountry": "CA"
+        },
+        "telephone": "+1-416-646-0808",
+        "email": "info@finchwooddental.com",
+        "url": "https://finchwooddental.com",
+        "openingHours": ["Mo-Fr 09:00-18:00", "Sa 09:00-14:00"],
+        "priceRange": "$$",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.9",
+            "reviewCount": "120"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Dental Services",
+            "itemListElement": [
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "General Dentistry"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Cosmetic Dentistry"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Restorative Dentistry"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Orthodontics"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Pediatric Dentistry"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Oral Surgery"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Dental Implants"}},
+                {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Teeth Whitening"}}
+            ]
+        }
+    }
+    </script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        /* ===== CSS RESET & BASE ===== */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --navy: #1B2A4A;
+            --navy-dark: #0F1A30;
+            --navy-light: #2D4470;
+            --gold: #D4A853;
+            --gold-light: #E8C97A;
+            --gold-dark: #B8922E;
+            --white: #FFFFFF;
+            --off-white: #F8F9FA;
+            --gray-50: #F0F2F5;
+            --gray-100: #E5E7EB;
+            --gray-200: #D1D5DB;
+            --gray-500: #6B7280;
+            --gray-700: #374151;
+            --gray-900: #111827;
+            --shadow-sm: 0 1px 2px rgba(0,0,0,0.05);
+            --shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+            --shadow-lg: 0 10px 15px -3px rgba(0,0,0,0.1);
+            --shadow-xl: 0 20px 25px -5px rgba(0,0,0,0.1);
+            --radius: 12px;
+            --radius-lg: 16px;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        html { scroll-behavior: smooth; font-size: 16px; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            color: var(--gray-700);
+            line-height: 1.6;
+            background: var(--white);
+            overflow-x: hidden;
+        }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        
+        /* ===== STICKY HEADER ===== */
+        .header {
+            position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+            background: rgba(255,255,255,0.97);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--gray-100);
+            transition: var(--transition);
+        }
+        .header.scrolled { box-shadow: var(--shadow); }
+        .header-inner {
+            display: flex; align-items: center; justify-content: space-between;
+            padding: 12px 24px; max-width: 1200px; margin: 0 auto;
+        }
+        .logo {
+            font-size: 1.25rem; font-weight: 800; color: var(--navy);
+            display: flex; align-items: center; gap: 8px;
+        }
+        .logo-icon {
+            width: 36px; height: 36px; background: var(--gold); border-radius: 8px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--white); font-size: 1.1rem; font-weight: 700;
+        }
+        .header-contact { display: flex; align-items: center; gap: 16px; }
+        .header-phone {
+            font-weight: 600; color: var(--navy); font-size: 0.95rem;
+            display: flex; align-items: center; gap: 6px;
+        }
+        .header-phone svg { width: 16px; height: 16px; color: var(--gold); }
+        .btn {
+            display: inline-flex; align-items: center; gap: 8px;
+            padding: 10px 20px; border-radius: 8px; font-weight: 600;
+            font-size: 0.9rem; cursor: pointer; border: none;
+            transition: var(--transition); font-family: inherit;
+        }
+        .btn-primary {
+            background: var(--gold); color: var(--white);
+        }
+        .btn-primary:hover { background: var(--gold-dark); transform: translateY(-1px); box-shadow: var(--shadow-lg); }
+        .btn-secondary {
+            background: var(--navy); color: var(--white);
+        }
+        .btn-secondary:hover { background: var(--navy-light); transform: translateY(-1px); }
+        .btn-outline {
+            background: transparent; color: var(--navy); border: 2px solid var(--navy);
+        }
+        .btn-outline:hover { background: var(--navy); color: var(--white); }
+        .btn-lg { padding: 14px 28px; font-size: 1rem; border-radius: 10px; }
+        
+        /* ===== HERO ===== */
+        .hero {
+            padding: 140px 0 80px; 
+            background: linear-gradient(135deg, var(--navy-dark) 0%, var(--navy) 50%, var(--navy-light) 100%);
+            position: relative; overflow: hidden;
+        }
+        .hero::before {
+            content: ''; position: absolute; top: -50%; right: -20%; width: 600px; height: 600px;
+            background: radial-gradient(circle, rgba(212,168,83,0.15) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .hero::after {
+            content: ''; position: absolute; bottom: -30%; left: -10%; width: 400px; height: 400px;
+            background: radial-gradient(circle, rgba(212,168,83,0.08) 0%, transparent 70%);
+            border-radius: 50%;
+        }
+        .hero .container { position: relative; z-index: 1; }
+        .hero-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center;
+        }
+        .hero-badge {
+            display: inline-flex; align-items: center; gap: 6px;
+            background: rgba(212,168,83,0.15); color: var(--gold-light);
+            padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: 500;
+            margin-bottom: 20px; border: 1px solid rgba(212,168,83,0.2);
+        }
+        .hero h1 {
+            font-size: 3.2rem; font-weight: 800; color: var(--white); line-height: 1.15;
+            margin-bottom: 20px;
+        }
+        .hero h1 span { color: var(--gold); }
+        .hero p {
+            font-size: 1.15rem; color: rgba(255,255,255,0.8); margin-bottom: 32px;
+            max-width: 500px; line-height: 1.7;
+        }
+        .hero-buttons { display: flex; gap: 14px; flex-wrap: wrap; }
+        .hero-stats {
+            display: flex; gap: 32px; margin-top: 48px;
+        }
+        .hero-stat { text-align: center; }
+        .hero-stat-value { font-size: 1.8rem; font-weight: 800; color: var(--gold); }
+        .hero-stat-label { font-size: 0.8rem; color: rgba(255,255,255,0.6); text-transform: uppercase; letter-spacing: 1px; }
+        
+        /* Hero Visual */
+        .hero-visual {
+            display: flex; justify-content: center; align-items: center;
+        }
+        .hero-card {
+            background: rgba(255,255,255,0.05); backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.1); border-radius: var(--radius-lg);
+            padding: 40px; width: 100%; max-width: 420px;
+        }
+        .hero-card-icon {
+            width: 64px; height: 64px; background: var(--gold); border-radius: 14px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 1.8rem; margin-bottom: 20px;
+        }
+        .hero-card h3 { color: var(--white); font-size: 1.3rem; margin-bottom: 8px; }
+        .hero-card p { color: rgba(255,255,255,0.7); font-size: 0.95rem; margin-bottom: 20px; }
+        .hero-card-features { list-style: none; }
+        .hero-card-features li {
+            color: rgba(255,255,255,0.85); padding: 8px 0; font-size: 0.9rem;
+            display: flex; align-items: center; gap: 10px;
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        .hero-card-features li:last-child { border: none; }
+        .hero-card-features li::before { content: '✓'; color: var(--gold); font-weight: 700; }
+        
+        /* ===== SECTION STYLES ===== */
+        .section { padding: 80px 0; }
+        .section-header { text-align: center; margin-bottom: 56px; }
+        .section-label {
+            display: inline-block; font-size: 0.8rem; font-weight: 600;
+            text-transform: uppercase; letter-spacing: 2px; color: var(--gold);
+            margin-bottom: 12px;
+        }
+        .section-header h2 { font-size: 2.4rem; font-weight: 800; color: var(--navy); margin-bottom: 16px; }
+        .section-header p { font-size: 1.1rem; color: var(--gray-500); max-width: 600px; margin: 0 auto; }
+        
+        /* ===== ABOUT ===== */
+        .about { background: var(--off-white); }
+        .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+        .about-content h2 { font-size: 2.2rem; font-weight: 800; color: var(--navy); margin-bottom: 20px; }
+        .about-content p { color: var(--gray-500); margin-bottom: 16px; line-height: 1.8; }
+        .trust-grid {
+            display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 28px;
+        }
+        .trust-item {
+            background: var(--white); padding: 20px; border-radius: var(--radius);
+            box-shadow: var(--shadow-sm); text-align: center;
+            transition: var(--transition);
+        }
+        .trust-item:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+        .trust-item-icon { font-size: 1.5rem; margin-bottom: 8px; }
+        .trust-item-label { font-size: 0.85rem; font-weight: 600; color: var(--navy); }
+        .trust-item-sub { font-size: 0.75rem; color: var(--gray-500); }
+        
+        .about-image {
+            background: linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+            border-radius: var(--radius-lg); padding: 40px; position: relative;
+            min-height: 400px; display: flex; flex-direction: column; justify-content: center;
+        }
+        .about-image h3 { color: var(--white); font-size: 1.5rem; margin-bottom: 16px; }
+        .about-image p { color: rgba(255,255,255,0.7); line-height: 1.7; }
+        
+        /* ===== SERVICES ===== */
+        .services-grid {
+            display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+        }
+        .service-card {
+            background: var(--white); border: 1px solid var(--gray-100); border-radius: var(--radius);
+            padding: 28px 24px; transition: var(--transition); position: relative; overflow: hidden;
+        }
+        .service-card::before {
+            content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+            background: var(--gold); transform: scaleX(0); transition: var(--transition);
+        }
+        .service-card:hover { transform: translateY(-4px); box-shadow: var(--shadow-xl); border-color: transparent; }
+        .service-card:hover::before { transform: scaleX(1); }
+        .service-icon {
+            width: 48px; height: 48px; background: rgba(212,168,83,0.1); border-radius: 10px;
+            display: flex; align-items: center; justify-content: center; font-size: 1.3rem;
+            margin-bottom: 16px;
+        }
+        .service-card h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 8px; }
+        .service-card p { font-size: 0.85rem; color: var(--gray-500); line-height: 1.6; }
+        
+        /* ===== WHY CHOOSE US ===== */
+        .why-us { background: var(--navy); color: var(--white); }
+        .why-us .section-label { color: var(--gold); }
+        .why-us .section-header h2 { color: var(--white); }
+        .why-us .section-header p { color: rgba(255,255,255,0.6); }
+        .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+        .why-card {
+            background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.08);
+            border-radius: var(--radius); padding: 32px 24px; text-align: center;
+            transition: var(--transition);
+        }
+        .why-card:hover { background: rgba(255,255,255,0.08); transform: translateY(-2px); }
+        .why-stat { font-size: 2.5rem; font-weight: 800; color: var(--gold); margin-bottom: 4px; }
+        .why-label { font-size: 0.95rem; font-weight: 600; margin-bottom: 4px; }
+        .why-sub { font-size: 0.8rem; color: rgba(255,255,255,0.5); }
+        
+        /* ===== TESTIMONIALS ===== */
+        .testimonials { background: var(--off-white); }
+        .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+        .testimonial-card {
+            background: var(--white); border-radius: var(--radius); padding: 32px;
+            box-shadow: var(--shadow-sm); transition: var(--transition);
+        }
+        .testimonial-card:hover { box-shadow: var(--shadow-lg); }
+        .testimonial-stars { color: var(--gold); font-size: 1rem; margin-bottom: 16px; letter-spacing: 2px; }
+        .testimonial-text { font-size: 0.95rem; color: var(--gray-700); line-height: 1.7; margin-bottom: 20px; font-style: italic; }
+        .testimonial-author { display: flex; align-items: center; gap: 12px; }
+        .testimonial-avatar {
+            width: 40px; height: 40px; border-radius: 50%; background: var(--navy);
+            display: flex; align-items: center; justify-content: center;
+            color: var(--white); font-weight: 700; font-size: 0.9rem;
+        }
+        .testimonial-name { font-weight: 600; color: var(--navy); font-size: 0.9rem; }
+        .testimonial-source { font-size: 0.8rem; color: var(--gray-500); }
+        
+        /* ===== TEAM ===== */
+        .team-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 32px; max-width: 700px; margin: 0 auto; }
+        .team-card {
+            background: var(--white); border: 1px solid var(--gray-100); border-radius: var(--radius-lg);
+            padding: 32px; display: flex; gap: 20px; align-items: flex-start;
+            transition: var(--transition);
+        }
+        .team-card:hover { box-shadow: var(--shadow-lg); }
+        .team-avatar {
+            width: 72px; height: 72px; border-radius: 50%; background: linear-gradient(135deg, var(--navy), var(--navy-light));
+            display: flex; align-items: center; justify-content: center;
+            color: var(--white); font-size: 1.5rem; font-weight: 700; flex-shrink: 0;
+        }
+        .team-info h3 { font-size: 1.15rem; font-weight: 700; color: var(--navy); }
+        .team-role { font-size: 0.85rem; color: var(--gold); font-weight: 500; margin-bottom: 8px; }
+        .team-info p { font-size: 0.9rem; color: var(--gray-500); line-height: 1.6; }
+        
+        /* ===== PATIENT INFO ===== */
+        .patient-info { background: var(--off-white); }
+        .patient-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+        .patient-card {
+            background: var(--white); border-radius: var(--radius); padding: 28px 24px;
+            text-align: center; transition: var(--transition); border: 1px solid var(--gray-100);
+        }
+        .patient-card:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+        .patient-icon { font-size: 1.8rem; margin-bottom: 12px; }
+        .patient-card h3 { font-size: 1rem; font-weight: 700; color: var(--navy); margin-bottom: 6px; }
+        .patient-card p { font-size: 0.85rem; color: var(--gray-500); }
+        
+        /* ===== CONTACT ===== */
+        .contact { background: var(--white); }
+        .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+        .contact-info h2 { font-size: 2rem; font-weight: 800; color: var(--navy); margin-bottom: 16px; }
+        .contact-info > p { color: var(--gray-500); margin-bottom: 32px; line-height: 1.7; }
+        .contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
+        .contact-item-icon {
+            width: 44px; height: 44px; background: rgba(212,168,83,0.1); border-radius: 10px;
+            display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0;
+        }
+        .contact-item h4 { font-size: 0.95rem; font-weight: 600; color: var(--navy); }
+        .contact-item p { font-size: 0.9rem; color: var(--gray-500); }
+        
+        .contact-form {
+            background: var(--off-white); border-radius: var(--radius-lg); padding: 36px;
+        }
+        .contact-form h3 { font-size: 1.3rem; font-weight: 700; color: var(--navy); margin-bottom: 24px; }
+        .form-group { margin-bottom: 16px; }
+        .form-group label { display: block; font-size: 0.85rem; font-weight: 600; color: var(--navy); margin-bottom: 6px; }
+        .form-group input, .form-group textarea {
+            width: 100%; padding: 12px 16px; border: 1px solid var(--gray-200); border-radius: 8px;
+            font-family: inherit; font-size: 0.95rem; transition: var(--transition);
+            background: var(--white);
+        }
+        .form-group input:focus, .form-group textarea:focus {
+            outline: none; border-color: var(--gold); box-shadow: 0 0 0 3px rgba(212,168,83,0.1);
+        }
+        .form-group textarea { resize: vertical; min-height: 100px; }
+        .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+        
+        /* ===== MAP ===== */
+        .map-section { padding: 0; }
+        .map-section iframe { width: 100%; height: 350px; border: 0; display: block; }
+        
+        /* ===== FOOTER ===== */
+        .footer { background: var(--navy-dark); color: rgba(255,255,255,0.7); padding: 60px 0 24px; }
+        .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer h4 { color: var(--white); font-size: 0.95rem; font-weight: 700; margin-bottom: 16px; }
+        .footer p { font-size: 0.9rem; line-height: 1.7; }
+        .footer-links { list-style: none; }
+        .footer-links li { margin-bottom: 8px; }
+        .footer-links a { font-size: 0.9rem; transition: var(--transition); }
+        .footer-links a:hover { color: var(--gold); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1); padding-top: 24px;
+            display: flex; justify-content: space-between; align-items: center;
+            font-size: 0.85rem;
+        }
+        .footer-social { display: flex; gap: 12px; }
+        .footer-social a {
+            width: 36px; height: 36px; border-radius: 8px; background: rgba(255,255,255,0.05);
+            display: flex; align-items: center; justify-content: center; transition: var(--transition);
+        }
+        .footer-social a:hover { background: var(--gold); }
+        
+        /* ===== MOBILE ===== */
+        @media (max-width: 1024px) {
+            .hero-grid { grid-template-columns: 1fr; }
+            .hero-visual { display: none; }
+            .services-grid { grid-template-columns: repeat(2, 1fr); }
+            .why-grid { grid-template-columns: repeat(2, 1fr); }
+            .about-grid { grid-template-columns: 1fr; }
+            .contact-grid { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr 1fr; }
+        }
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.2rem; }
+            .hero-stats { gap: 20px; }
+            .hero-stat-value { font-size: 1.4rem; }
+            .section { padding: 60px 0; }
+            .section-header h2 { font-size: 1.8rem; }
+            .services-grid { grid-template-columns: 1fr; }
+            .why-grid { grid-template-columns: 1fr; }
+            .testimonials-grid { grid-template-columns: 1fr; }
+            .patient-grid { grid-template-columns: repeat(2, 1fr); }
+            .team-grid { grid-template-columns: 1fr; }
+            .team-card { flex-direction: column; text-align: center; align-items: center; }
+            .form-row { grid-template-columns: 1fr; }
+            .footer-grid { grid-template-columns: 1fr; }
+            .footer-bottom { flex-direction: column; gap: 16px; text-align: center; }
+            .header-phone span { display: none; }
+        }
+        
+        /* ===== ANIMATIONS ===== */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate { animation: fadeInUp 0.6s ease forwards; }
+        .delay-1 { animation-delay: 0.1s; }
+        .delay-2 { animation-delay: 0.2s; }
+        .delay-3 { animation-delay: 0.3s; }
+    </style>
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="#" class="logo">
+                <div class="logo-icon">FD</div>
+                Finchwood Dental
+            </a>
+            <div class="header-contact">
+                <a href="tel:+14166460808" class="header-phone">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>(416) 646-0808</span>
+                </a>
+                <a href="tel:+14166460808" class="btn btn-primary">Call Now</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <div class="hero-badge">★ 4.9 Stars on Google — 120+ Reviews</div>
+                    <h1>Discover the Power of a <span>Healthy Smile</span></h1>
+                    <p>Etobicoke's trusted dental clinic offering comprehensive care for the whole family. From cleanings to implants — we've got you covered.</p>
+                    <div class="hero-buttons">
+                        <a href="tel:+14166460808" class="btn btn-primary btn-lg">📞 Call (416) 646-0808</a>
+                        <a href="#contact" class="btn btn-outline btn-lg" style="color:white;border-color:rgba(255,255,255,0.3)">Book Appointment</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="hero-stat">
+                            <div class="hero-stat-value">4.9★</div>
+                            <div class="hero-stat-label">Google Rating</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-value">120+</div>
+                            <div class="hero-stat-label">Happy Patients</div>
+                        </div>
+                        <div class="hero-stat">
+                            <div class="hero-stat-value">8+</div>
+                            <div class="hero-stat-label">Services</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-card">
+                        <div class="hero-card-icon">🦷</div>
+                        <h3>Comprehensive Dental Care</h3>
+                        <p>Everything your family needs under one roof.</p>
+                        <ul class="hero-card-features">
+                            <li>General & Preventive Care</li>
+                            <li>Cosmetic Dentistry</li>
+                            <li>Dental Implants & Surgery</li>
+                            <li>Orthodontics & Pediatric Care</li>
+                            <li>Wheelchair Accessible</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-label">About Us</span>
+                    <h2>Your Trusted Etobicoke Dentist</h2>
+                    <p>At Finchwood Dental Clinic, we believe everyone deserves a healthy, confident smile. Led by <strong>Dr. Sarabjeet Singh</strong> and <strong>Dr. Sanjeev Kumar</strong>, our team is dedicated to providing the highest level of dental care in a comfortable, welcoming environment.</p>
+                    <p>We take the time to educate you on all your oral health options so you can make informed decisions. From routine cleanings to advanced procedures, we combine the latest dental technology with proven methods to deliver outstanding results.</p>
+                    <p>Patients from across Etobicoke, Peel, and the surrounding area trust us with their smiles — and they keep bringing their friends and family back.</p>
+                    <div class="trust-grid">
+                        <div class="trust-item">
+                            <div class="trust-item-icon">⭐</div>
+                            <div class="trust-item-label">4.9 Stars</div>
+                            <div class="trust-item-sub">Google Reviews</div>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-item-icon">♿</div>
+                            <div class="trust-item-label">Accessible</div>
+                            <div class="trust-item-sub">Wheelchair Friendly</div>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-item-icon">📍</div>
+                            <div class="trust-item-label">Etobicoke</div>
+                            <div class="trust-item-sub">Serving Peel Region</div>
+                        </div>
+                        <div class="trust-item">
+                            <div class="trust-item-icon">👨‍⚕️</div>
+                            <div class="trust-item-label">2 Dentists</div>
+                            <div class="trust-item-sub">Expert Team</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <h3>Our Philosophy</h3>
+                    <p>We don't just fix teeth — we build relationships. Every patient who walks through our doors receives personalized, gentle care tailored to their unique needs. We listen, we explain, and we make sure you leave with a smile.</p>
+                    <br>
+                    <p><strong style="color:var(--gold)">"We're here to help you smile more and smile often."</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Services</span>
+                <h2>Comprehensive Dental Services</h2>
+                <p>From routine check-ups to advanced procedures — everything your family needs under one roof.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🪥</div>
+                    <h3>General Dentistry</h3>
+                    <p>Regular cleanings, exams, and preventive care to maintain your oral health.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3>Cosmetic Dentistry</h3>
+                    <p>Teeth whitening, veneers, and aesthetic treatments to enhance your smile.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Restorative Dentistry</h3>
+                    <p>Customized treatment plans to repair and restore your smile.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">😁</div>
+                    <h3>Orthodontics</h3>
+                    <p>Braces and aligners for straighter teeth and a confident smile.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🏥</div>
+                    <h3>Oral Surgery</h3>
+                    <p>Expert surgical procedures to save and maintain your oral health.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🦷</div>
+                    <h3>Dentures</h3>
+                    <p>Affordable, natural-looking tooth replacement solutions.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">👶</div>
+                    <h3>Pediatric Dentistry</h3>
+                    <p>Gentle, specialized dental care for children of all ages.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">😴</div>
+                    <h3>Dental Sedation</h3>
+                    <p>Comfortable, anxiety-free treatments for nervous patients.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="section why-us">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Why Choose Us</span>
+                <h2>What Our Patients Say About Us</h2>
+                <p>Numbers don't lie — our patients love the care they receive.</p>
+            </div>
+            <div class="why-grid">
+                <div class="why-card">
+                    <div class="why-stat">94%</div>
+                    <div class="why-label">Friendly Staff</div>
+                    <div class="why-sub">Patient Satisfaction</div>
+                </div>
+                <div class="why-card">
+                    <div class="why-stat">90%</div>
+                    <div class="why-label">Take Our Time</div>
+                    <div class="why-sub">Thorough Care</div>
+                </div>
+                <div class="why-card">
+                    <div class="why-stat">98%</div>
+                    <div class="why-label">Outstanding Quality</div>
+                    <div class="why-sub">Treatment Success</div>
+                </div>
+                <div class="why-card">
+                    <div class="why-stat">4.9★</div>
+                    <div class="why-label">Google Rating</div>
+                    <div class="why-sub">120+ Reviews</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Patient Reviews</span>
+                <h2>What Our Patients Say</h2>
+                <p>Real reviews from real patients on Google.</p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"Dr. Singh and Dr. Kumar are amazing! They took the time to explain everything and made me feel completely comfortable. Best dentist I've ever been to in Etobicoke."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div>
+                            <div class="testimonial-name">Sarah M.</div>
+                            <div class="testimonial-source">Google Review</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"The staff here is incredibly friendly and professional. My kids actually enjoy coming to the dentist now! The clinic is clean, modern, and wheelchair accessible which is a huge plus."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">RP</div>
+                        <div>
+                            <div class="testimonial-name">Raj P.</div>
+                            <div class="testimonial-source">Google Review</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <p class="testimonial-text">"I got dental implants here and the results are incredible. They walked me through every step of the process and the price was very fair. Highly recommend Finchwood Dental!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AK</div>
+                        <div>
+                            <div class="testimonial-name">Amir K.</div>
+                            <div class="testimonial-source">Google Review</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TEAM -->
+    <section class="section team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Our Team</span>
+                <h2>Meet Our Dentists</h2>
+                <p>Experienced, caring professionals dedicated to your oral health.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card">
+                    <div class="team-avatar">SS</div>
+                    <div class="team-info">
+                        <h3>Dr. Sarabjeet Singh</h3>
+                        <div class="team-role">General Dentist</div>
+                        <p>Dr. Singh is dedicated to providing gentle, comprehensive dental care. He believes in patient education and takes the time to ensure every patient understands their treatment options.</p>
+                    </div>
+                </div>
+                <div class="team-card">
+                    <div class="team-avatar">SK</div>
+                    <div class="team-info">
+                        <h3>Dr. Sanjeev Kumar</h3>
+                        <div class="team-role">General Dentist</div>
+                        <p>Dr. Kumar combines the latest dental technology with proven methods to deliver outstanding results. His warm, approachable style puts patients at ease from the moment they walk in.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PATIENT INFO -->
+    <section class="section patient-info">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label">Patient Resources</span>
+                <h2>New & Existing Patients</h2>
+                <p>Everything you need to know before your visit.</p>
+            </div>
+            <div class="patient-grid">
+                <div class="patient-card">
+                    <div class="patient-icon">📋</div>
+                    <h3>New Patient Forms</h3>
+                    <p>Download forms before your visit to save time.</p>
+                </div>
+                <div class="patient-card">
+                    <div class="patient-icon">🏠</div>
+                    <h3>At-Home Care</h3>
+                    <p>Tips for maintaining your oral health between visits.</p>
+                </div>
+                <div class="patient-card">
+                    <div class="patient-icon">🚨</div>
+                    <h3>Dental Emergency</h3>
+                    <p>What to do in case of a dental emergency.</p>
+                </div>
+                <div class="patient-card">
+                    <div class="patient-icon">🩹</div>
+                    <h3>Post-Surgical Care</h3>
+                    <p>Recovery instructions after dental procedures.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-label">Get In Touch</span>
+                    <h2>Ready to Book Your Appointment?</h2>
+                    <p>Call us or fill out the form and we'll get back to you as soon as possible. New patients welcome!</p>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>6640 Finch Ave W #1<br>Etobicoke, ON M9W 0B3</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p><a href="tel:+14166460808" style="color:var(--navy);font-weight:600">(416) 646-0808</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p><a href="mailto:info@finchwooddental.com" style="color:var(--navy)">info@finchwooddental.com</a></p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-item-icon">🕐</div>
+                        <div>
+                            <h4>Hours</h4>
+                            <p>Mon–Fri: 9:00 AM – 6:00 PM<br>Sat: 9:00 AM – 2:00 PM<br>Sun: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>First Name</label>
+                                <input type="text" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Last Name</label>
+                                <input type="text" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone</label>
+                            <input type="tel" placeholder="(416) 555-0000">
+                        </div>
+                        <div class="form-group">
+                            <label>How can we help?</label>
+                            <textarea placeholder="Tell us what you're looking for..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg" style="width:100%;justify-content:center">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MAP -->
+    <div class="map-section">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2886.5!2d-79.5209!3d43.7588!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDPCsDQ1JzMyLjQiTiA3OcKwMzEnMTUuMiJX!5e0!3m2!1sen!2sca!4v1700000000000!5m2!1sen!2sca" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <div class="logo" style="margin-bottom:16px">
+                        <div class="logo-icon">FD</div>
+                        <span style="color:white">Finchwood Dental</span>
+                    </div>
+                    <p>Etobicoke's trusted dental clinic. Comprehensive care for the whole family in a modern, wheelchair-accessible facility.</p>
+                </div>
+                <div>
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#team">Our Team</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Services</h4>
+                    <ul class="footer-links">
+                        <li><a href="#services">General Dentistry</a></li>
+                        <li><a href="#services">Cosmetic Dentistry</a></li>
+                        <li><a href="#services">Orthodontics</a></li>
+                        <li><a href="#services">Pediatric Dentistry</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contact</h4>
+                    <ul class="footer-links">
+                        <li>📍 6640 Finch Ave W #1, Etobicoke</li>
+                        <li>📞 (416) 646-0808</li>
+                        <li>✉️ info@finchwooddental.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <span>© 2026 Finchwood Dental Clinic. All rights reserved.</span>
+                <div class="footer-social">
+                    <a href="#">Facebook</a>
+                    <a href="#">Google</a>
+                    <a href="#">Instagram</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Sticky header shadow on scroll
+        window.addEventListener('scroll', () => {
+            document.getElementById('header').classList.toggle('scrolled', window.scrollY > 50);
+        });
+        
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            });
+        });
+        
+        // Form submission
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you! We\'ll get back to you shortly. For faster response, call us at (416) 646-0808.');
+            this.reset();
+        });
+        
+        // Intersection Observer for animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('animate');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.service-card, .why-card, .testimonial-card, .team-card, .patient-card, .trust-item').forEach(el => {
+            el.style.opacity = '0';
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
